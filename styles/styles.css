@@ -132,3 +132,43 @@ img {
               text-align: center;
        }
 }
+
+#countdown {
+    background-color: #A94770;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    margin: 20px auto;
+    max-width: 600px;
+    border-radius: 10px;
+}
+
+#timer {
+    font-size: 28px;
+    color: white;
+}
+
+/* Reservations Table */
+table {
+       width: 80%;
+       margin: 25px auto;
+       border-collapse: collapse;
+       background-color: white;
+}
+
+th {
+       background-color: #A94770;
+       color: white;
+       padding: 12px;
+       text-align: left;
+}
+
+td {
+       padding: 12px;
+       border: 1px solid #A94770;
+       color: #333333;
+}
+
+tr:nth-child(even) {
+       background-color: #FCEAF1;
+}
