@@ -172,3 +172,11 @@ td {
 tr:nth-child(even) {
        background-color: #FCEAF1;
 }
+
+#map {
+    width: 100%;
+    max-width: 800px;
+    height: 400px;
+    border: 2px solid #555;
+    margin: 20px auto;
+}
